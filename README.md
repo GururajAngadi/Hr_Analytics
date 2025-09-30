@@ -11,7 +11,7 @@ This project analyzes employee data in Excel, covering demographics, job roles, 
 
 
 ## Dataset  
-**[Dataset](https://github.com/vishwagangaraddi/HR-Analytics/blob/main/HR_Analytics_DATA.csv)**  
+**[Dataset](https://github.com/GururajAngadi/Hr_Analytics/blob/main/HR_Analytics_DATA.csv)**  
 
 ## KPIs & Charts  
 - **Total Employees**  
@@ -26,8 +26,8 @@ This project analyzes employee data in Excel, covering demographics, job roles, 
 - **Average Monthly Income (Attrited vs Retained)**  
 - **Job Role vs Attrition Distribution**  
 - **Overall Employee Satisfaction Score**  
-- **Dashboard Interaction Excel [View Dashboard](https://github.com/vishwagangaraddi/HR-Analytics/blob/main/Excel-Hr%20Analytics%20Dashboard.png)**  
-- **Dashboard Interaction Power BI [View Dashboard](https://github.com/vishwagangaraddi/HR-Analytics/blob/main/PowerBi-%20Hr%20Analytics%20Dashboard.png)**
+- **Dashboard Interaction Excel [View Dashboard](https://github.com/GururajAngadi/Hr_Analytics/blob/main/Excel-Hr%20Analytics%20Dashboard.png)**  
+- **Dashboard Interaction Power BI [View Dashboard](https://github.com/GururajAngadi/Hr_Analytics/blob/main/PowerBi-%20Hr%20Analytics%20Dashboard.png)**
 
 
 ## Process  
@@ -50,10 +50,10 @@ This project analyzes employee data in Excel, covering demographics, job roles, 
 ## Dashboards  
 
 - **Excel Dashboard**  
-**![Excel Dashboard](https://github.com/vishwagangaraddi/HR-Analytics/blob/main/Excel-Hr%20Analytics%20Dashboard.png)**  
+**![Excel Dashboard](https://github.com/GururajAngadi/Hr_Analytics/blob/main/Excel-Hr%20Analytics%20Dashboard.png)**  
 
 - **Power BI Dashboard**  
-**![Power BI Dashboard](https://github.com/vishwagangaraddi/HR-Analytics/blob/main/PowerBi-%20Hr%20Analytics%20Dashboard.png)**  
+**![Power BI Dashboard](https://github.com/GururajAngadi/Hr_Analytics/blob/main/PowerBi-%20Hr%20Analytics%20Dashboard.png)**  
 
 
 ## Insights  
@@ -72,7 +72,7 @@ This project analyzes employee data in Excel, covering demographics, job roles, 
 
 
 ## SQL Queries
-**[SQL Queries](https://github.com/vishwagangaraddi/HR-Analytics/blob/main/Hr_Analytics%20SQL%20queries.sql)**
+**[SQL Queries](https://github.com/GururajAngadi/Hr_Analytics/blob/main/Hr_Analytics%20SQL%20queries.sql)**
 
 ## Final Conclusion  
 This HR analytics project shows how dashboards can transform employee data into actionable insights. By identifying the key drivers of attrition across age, salary, job roles, education, and gender, HR leaders can design better retention strategies, improve employee satisfaction, and reduce overall attrition costs.  
